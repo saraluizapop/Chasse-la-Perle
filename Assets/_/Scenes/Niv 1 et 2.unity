@@ -208525,6 +208525,8 @@ PlayableDirector:
     value: {fileID: 2102078667}
   - key: {fileID: -2204261810311221693, guid: 1d2c0fa66e64592478d4cd97736b9b0d, type: 2}
     value: {fileID: 2102078672}
+  - key: {fileID: -1423647857907639765, guid: 1d2c0fa66e64592478d4cd97736b9b0d, type: 2}
+    value: {fileID: 5515747012517545578}
   m_ExposedReferences:
     m_References: []
 --- !u!114 &993575764
@@ -334945,6 +334947,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2891966450314399747, guid: 440195fa05b348143a959a8c56238402, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 960
+      objectReference: {fileID: 0}
+    - target: {fileID: 2891966450314399747, guid: 440195fa05b348143a959a8c56238402, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 479
+      objectReference: {fileID: 0}
     - target: {fileID: 3313000264441850539, guid: 440195fa05b348143a959a8c56238402, type: 3}
       propertyPath: m_Pivot.x
       value: 0
