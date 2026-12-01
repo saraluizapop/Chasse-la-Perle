@@ -32,7 +32,7 @@ public class CutsceneController : MonoBehaviour
         // 2. Réactive le personnage, sa caméra et le HUD
         if (joueur != null) joueur.SetActive(true);
         if (cameraJoueur != null) cameraJoueur.SetActive(true);
-        if (canvasHUD != null) canvasHUD.SetActive(true);
+        
 
         // 3. Verrouille le curseur pour le gameplay
         Cursor.lockState = CursorLockMode.Locked;
