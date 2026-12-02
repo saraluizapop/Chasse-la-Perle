@@ -1,0 +1,5675 @@
+fileFormatVersion: 2
+guid: 6720d7d4c96c99548892c48bda270fa6
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 327
+        width: 132
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76f0fafdb0391eb43bfef620cb12b337
+      internalID: -1159692197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 470
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3a0c51a238abb240b423453b5e7fb9b
+      internalID: 498156098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 469
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be7f5bd2f1e46274ba4b0f768a58a50b
+      internalID: 1044320887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 468
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ede508ef8bfdef14bbe4060672a38653
+      internalID: -766152162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 463
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88e556289006a76439e7576f3ad8139c
+      internalID: -49526587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 326
+        width: 147
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4041f7d8d959c8c438c23b1820446964
+      internalID: -1768301156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 463
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21f913ae1e9865a4e972f313134ce2b9
+      internalID: 233491436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 464
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb65526827111b1468168215fd8bd85f
+      internalID: -776580033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 329
+        width: 136
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a607e32fe0cd74449a9c4666b3402f7e
+      internalID: 498195562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 461
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dde9e625692fe643a70a55eaba5d594
+      internalID: 1981955350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 464
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a2cacbbf49e8264e9cee772d2289b2d
+      internalID: 1956609260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 449
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b40e7049874d15d429bd03be3e10434c
+      internalID: -1420261530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 331
+        width: 147
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57c9c9197222ab54884fb97e4a057cae
+      internalID: 1899664250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 458
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 851c47de1ec2cb1428f9dd3e8e6f58c8
+      internalID: 116599667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 341
+        width: 137
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 993b8dcf954ac334ab72e8132d9ccd1b
+      internalID: -2122543604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 328
+        width: 167
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f728b0edc0b43242be909ac8c3ee36a
+      internalID: 604813778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 449
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 288b45d81adf12a4da3959a6a1f1038f
+      internalID: -1492822352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 455
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f157a0297d551944832ce7c9b41ffc2
+      internalID: -253181588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 450
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66a19df780ae9d243a0ee7036ee278cf
+      internalID: 318168463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 332
+        width: 120
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67377be4bb5fc324f9f996e2b440746b
+      internalID: -1346640563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 449
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a12cd42c2baa0c47b38d13030d5282a
+      internalID: -299363050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 451
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7bd3cf8deea3694a93350dc5b6415d1
+      internalID: 1291945856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 446
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1ab85d1b0504b847980c7df4b5d4d3f
+      internalID: 1601218270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 449
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78e6eecef2e3e494d8dff6e7e0a44bb7
+      internalID: -359536165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 450
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5358b9bd39f81b54f822ffa1adae8f0a
+      internalID: -882904213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 448
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ee038e20dc68be43a92ea4e74abcaf3
+      internalID: -758150207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 449
+        width: 9
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ee3fa4cb0a368d4bbee7acf5fa19961
+      internalID: -498109894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 447
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cdf89cb6a4b13d45875364c29a11638
+      internalID: -944392706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 339
+        width: 142
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f67f6a546f43534286c233199054de3
+      internalID: -685982569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 451
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a37207351eeef1e4dba48edbd1a27924
+      internalID: 2087063647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 451
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 039ed85472e4da24fa0bfc315cdcb606
+      internalID: -534893135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 440
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41c59ad20f9fd6740a75b670ad8dd244
+      internalID: -361087442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 425
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 954237cb4509b2240b52efcc3b70319d
+      internalID: -599382918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 423
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04211be62caa1d54a8e51c25f8e0d583
+      internalID: -262364065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 416
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7ce73f963923484f97262b0215ce1dc
+      internalID: -918445072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 418
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 629dc81069ccc5347b1ff334be345924
+      internalID: -1705169784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 409
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 190f09f7036852e418833080ea56f251
+      internalID: 1067997382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 407
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f57a6d3199797dc47b6b4abee7b8348c
+      internalID: 1987946639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 371
+        width: 8
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ed44d0bf544fa34a8753cae2b727a8b
+      internalID: 1583055608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 374
+        width: 8
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bbc1c729f8a65541928806d5451f4cb
+      internalID: 233437265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 366
+        width: 21
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fdb8d3a849b4244a8ce8705393e5c33
+      internalID: 1391750580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 400
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e588ce7ccbd71e49beaa48f3f6cf268
+      internalID: -196084673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 403
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c2b947842e734b4c8ede69317204801
+      internalID: 1767433452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 403
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98f1109a3eef0a3449a0db100bf0b94f
+      internalID: -1813576398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 408
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 933607ca1e7c7f14f9f0dec6b5a672df
+      internalID: -451331084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 379
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65a53ea0feeef1546ab5ce1ba054f056
+      internalID: -1544516971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 379
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df156832a74523249a71dad419e316a0
+      internalID: -1128350841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 372
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b10537c5ce70ef04e802c791154fcf56
+      internalID: -1331082732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 372
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49791fcabbda92b459e167780fd810fc
+      internalID: 1880015646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 364
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1ace4555f2b0f74e89436e2238e4697
+      internalID: -1819827133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 365
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10c4947384fc81a4eabaf87366c564fa
+      internalID: 1239377029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_51
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 367
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4e297295ede27f47b42aecda5637c88
+      internalID: 1401249690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_52
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 367
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ef978cae94508d4dbb5a448294f6339
+      internalID: -1908281026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_53
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 357
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ada9cfe5e543b8848a963485c0341643
+      internalID: 115256552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_54
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 362
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3147998c341e3584785f3dd46fa96294
+      internalID: -1427657295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_55
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 345
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31419039e97810245957d9b721104f22
+      internalID: 323379922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_56
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 350
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b6434b5cc79c534481480f63d55c44b
+      internalID: -1935842607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_57
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 338
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0db98ca086c65c41943e313e9817620
+      internalID: 347279540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_58
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 338
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf077535f7d8110459126568f8efd739
+      internalID: 714853013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_59
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 333
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 396843b6eac92984880b3c816ab2bcbd
+      internalID: -1050621425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_60
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 339
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b44239a69d1ae949a8ad7391405aabf
+      internalID: 1988213356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_61
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 340
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4694672c3fe5580468555a4b02b4270d
+      internalID: -436694727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_62
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 339
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae423dc8fcbc41a4280de19ba2d35710
+      internalID: -991027355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_63
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 338
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f6479dde8ab6e14d827ff227dff3d62
+      internalID: 1152391487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_64
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 333
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 166817af310c698459ac8b9652c80417
+      internalID: -381239822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_65
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 330
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 490ecfe3163074c44b3c87fb19faa6ba
+      internalID: 108846720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_66
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 331
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a2e730adddc7464f9517876563dc14a
+      internalID: 609446035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_67
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 335
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a85e2249636cae14ea14bb00838a41ca
+      internalID: -1206254662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_68
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 330
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe0690549f4eed14498207615b1b3f94
+      internalID: 608716795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_69
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 328
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6d74da7ce454824786c8e21e8503384
+      internalID: 12686382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_70
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 324
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e1928cfd10f0ba4ebd6fcf4b575d99d
+      internalID: -866689205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_71
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 329
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 398ba7e5ee8b1fd489a2b9ed4a8085cd
+      internalID: 1107248029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_72
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 327
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3beef64b637404540b9a7504f3bf868b
+      internalID: -45898810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_73
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 305
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc0c6f3199b95634e9e0eb2cf3a8ccce
+      internalID: 1041793023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_74
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 310
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 586e6f0de8a71a247bb58e1073d3ed62
+      internalID: -407116269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_75
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 307
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeeb7271ae965b94db9decedc5886ec1
+      internalID: -1649731059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_76
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 309
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 843db7321c73c284b8dde3285f3dbc3e
+      internalID: -1721821133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_77
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 308
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f01fa1c1b3e624247b95e7ea5dd4c1f0
+      internalID: -1086403146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_78
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 305
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f71d86ce4d45b242b609c11b843a44a
+      internalID: 1016758556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_79
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 308
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d041c94f7b86b14a8ed6d7ea79fe97a
+      internalID: 1149118987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_80
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 291
+        width: 5
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a3eed04baf30824692b17e807a06a86
+      internalID: -1113887663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_81
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 304
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 404f874669aa0fc44821a8a10d33ad7b
+      internalID: -1761146762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_82
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 304
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f01dcc30ef380bc43890b17c1e610e59
+      internalID: 997066035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_83
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 300
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 141a4dffc233c2740a2e876ea10b30ae
+      internalID: 24210291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_84
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 299
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 158dc06873b299a4494cbb662c62fb07
+      internalID: 1157000828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_85
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 303
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd129d9ae6537fb418d16f84c3334445
+      internalID: 1302183075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_86
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 304
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8df85ee5c8766b34a9d92645229235af
+      internalID: 322754116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_87
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 300
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13018e00a5bc67e4f92f34c7db554285
+      internalID: 1249521321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_88
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 299
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 035cf6b9e54e735439160f46e7f58cd7
+      internalID: -1445076993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_89
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 181
+        width: 133
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c10516f3be9c35849a58b8acab80c955
+      internalID: -16812560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_90
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 295
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31e6590ab06bacc47b29afc155e3d2d7
+      internalID: -545471894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_91
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 287
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cecf3bf6dc8924f4b895ab5d043bbc10
+      internalID: 1059705022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_92
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 296
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5d0772721aac1e44a4eaa67b347b4ca
+      internalID: -1561510348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_93
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 166
+        width: 124
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27b786eeb6ef8d345ad6678b1c979c72
+      internalID: 2100654761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_94
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 291
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a04604cd12b9434ab814274d7a97d70
+      internalID: 1457429379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_95
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 180
+        width: 128
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a25282b614209b94392ce46c41c2811e
+      internalID: -249761264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_96
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 288
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66cfacda8ede8a242a3f4a84602f0590
+      internalID: -1536093766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_97
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 289
+        width: 9
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc2592e1cf2a6844a82d2444e339a88f
+      internalID: -643029689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_98
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 291
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80b0dfe84e527db45ad9b1b2e255c085
+      internalID: 1772047819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_99
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 291
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a9f9e89e633d2647a0495f6541c1a5b
+      internalID: 1774537392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_100
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 165
+        width: 142
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ffe6fad0a19ea846adb5d74574a88cd
+      internalID: 1029756947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_101
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 290
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c136888c3a58574caff795efaef13f6
+      internalID: 559530564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_102
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 292
+        width: 24
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db7509cbfe92943498190ff9d1d38761
+      internalID: 666495766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_103
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 289
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 491496d4c7462cb409553024acfeecb1
+      internalID: -1317931870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_104
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 290
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22bd1cc641198fc4a83394197aad80b4
+      internalID: -651687925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_105
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 170
+        width: 137
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22b4288fc2c0ea740ad51d2c804427e1
+      internalID: -1223517650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_106
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 289
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2c71546e2148474a850258191cac7e7
+      internalID: 1304855033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_107
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 291
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da136a6c2841c064d8f9c170a3e6dcca
+      internalID: -471774112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_108
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 175
+        width: 142
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dea00bdddcbd52d4e814f1ceaa3575cc
+      internalID: -234580456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_109
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 290
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11ea7bcc47adcd240aef825caf47533d
+      internalID: -115699253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_110
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 291
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7d635b37b7776c44a5b08ca9df61420
+      internalID: 964043859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_111
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 177
+        width: 142
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac1d708ca49dc944390ecc9e2e1a4a20
+      internalID: -1685075491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_112
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 290
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4063a344c6bfbb74abaa987dace426c9
+      internalID: -1471330544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_113
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 292
+        width: 24
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0bb107cd88118348bd01a285e7ee4d0
+      internalID: 2043386564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_114
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 289
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94844c22d98b46b44aae3235bdd05a9b
+      internalID: -1900581145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_115
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 176
+        width: 156
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b97370512fac93247bd83b06040760c4
+      internalID: -1938453082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_116
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 291
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d457ad6cdc16b524f8383cde4f4453a5
+      internalID: -1950693525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_117
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 291
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca06e66859e08fb45a2951b3e95b5ff1
+      internalID: 805020398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_118
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 274
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd43ea71bb79d334fa908066288b253a
+      internalID: -1483906765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_119
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 256
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33145ee984c0c20478dd5d06c2e08936
+      internalID: 338026728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_120
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 258
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d205058f9b87794f9c91a90b3d0baf4
+      internalID: 629286127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_121
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 249
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fab761ce3cdf42944bac6085da8dbc6d
+      internalID: 843234857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_122
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 220
+        width: 10
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3768dc2a1c5a27f4ab26eda3b5382aa2
+      internalID: -217094769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_123
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 211
+        width: 8
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 313574f400796c44cb8f3995ec8d7d8c
+      internalID: 1325254789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_124
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 214
+        width: 8
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da47a2b33160aee40b964db7cbc5de84
+      internalID: 2109097990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_125
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 202
+        width: 25
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6e4baab248fbaf41ab6cf87bf66d636
+      internalID: 1543799789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_126
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 240
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f2df8f454454b54784f405673aab7ee
+      internalID: -178735376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_127
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 243
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b092612543dc894fadbb80b82542a4d
+      internalID: -1257740055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_128
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 248
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8478d06b5becd6a4ab9501b55e91d661
+      internalID: -823601918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_129
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 224
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b79ee3525f01fda4bb6727f13bf753dd
+      internalID: -2140430058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_130
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 230
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b418340fac1472a45afd97bb8c59b52b
+      internalID: -1791595684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_131
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 210
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af8a7ae3629fab84195e8b6c308dec67
+      internalID: -1745700206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_132
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 219
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da5ed1be4b1acd44b8a5edf19ff49172
+      internalID: -1528208301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_133
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 212
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2554882d90e2844d813eaca7fe2076d
+      internalID: 1844003757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_134
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 212
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70bd70b9afe4e134a945d49a5c63a7fd
+      internalID: 2109750030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_135
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 205
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4177ec1291191594a88dfa4dcb9de214
+      internalID: -2020683541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_136
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 207
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0f8a20a50a2b1b4e8a39f157fdfc89d
+      internalID: -336397146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_137
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 207
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5fb8578b6012a149ac2c412c8004e34
+      internalID: 1373447686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_138
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 195
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32af449e3d07bdf48b19530d86389e13
+      internalID: 1071807076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_139
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 202
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dad735a42ded0ce47bba6931649bd56d
+      internalID: -1144921458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_140
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 193
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f57d1b06cf848a84f90f887202b53dbc
+      internalID: -330513172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_141
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 186
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7f73f672c8f6e548b6daf4a18789f9c
+      internalID: 1539740521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_142
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 180
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f01d60bee0e38a4d911a5e0c7be4fc4
+      internalID: -556562461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_143
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 178
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bfedbecb8c8c994cb69b67ee6a4c2a6
+      internalID: 177344418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_144
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 173
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deda65774704e624aa2825e9a74ef00e
+      internalID: 22435501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_145
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 179
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be8a78a821de0da4e9fca92d35c5317b
+      internalID: -351666360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_146
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 176
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a1358ddcb51951418bce62472647bb8
+      internalID: 1079131438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_147
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 178
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abc581bdc6176dd46a7efc5c1bfe8472
+      internalID: 1848229393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_148
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 177
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b85b292704dd7247a278a6bad23470c
+      internalID: 18055680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_149
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 170
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39b293d6bf0a4734086fe9cdadc1acbf
+      internalID: 1712689590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_150
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 168
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78aec4548404a2c4d94f76309091c51b
+      internalID: 2096329707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_151
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 170
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24b723bf03e493f4a83014c67e5b0d06
+      internalID: -665124305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_152
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 169
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd83f2eac2b73c84280555b51723b9bb
+      internalID: 359572448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_153
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 171
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed862ffb8b11ed44e9c8c5b7c735bfd8
+      internalID: -850661532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_154
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 149
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99f20cc19e5cc17458a5e989f75d851e
+      internalID: -952143846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_155
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 150
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73a200c1c6beb2b4a9197264b0cd26fd
+      internalID: 1041604070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_156
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 145
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c65ab2468a8a84b4aa9e308cf09caec8
+      internalID: 1886584473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_157
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 147
+        width: 10
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2a8a33167eba2b45951d648eb0f3ce0
+      internalID: -1744824433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_158
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 146
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cd7bbbcf5cbd7f46ab79889a1e4e900
+      internalID: 419331183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_159
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 145
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c948e622686a44848b85b2b7cea921fd
+      internalID: -1335929858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_160
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 131
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 930eab2b8f26daa4cb0eff940069c929
+      internalID: 1834796161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_161
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 144
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26c60ba893613f243be6efcea2be7fe3
+      internalID: -632701202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_162
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 137
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e3fe02ca67fda045bb98b4220b7b1d9
+      internalID: 2107730186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_163
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 141
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63e4dd479425a244b98dd28b20169a1a
+      internalID: 946850898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_164
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 138
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbaccfff5973e004fbb938269ae79fcd
+      internalID: -1536044272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_165
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 141
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58dc154cb3e0ebe4aab4b9b1caf8cbca
+      internalID: 875941652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_166
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 142
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe3b2f6296966b34bbb4785fe8f2c581
+      internalID: 2048033707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_167
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 124
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 073a73a5ca24a334d9c0dff991b8fdf2
+      internalID: 1612389796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_168
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 129
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a32782129356be2498393014b088190e
+      internalID: 1468007301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_169
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 19
+        width: 130
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 863082a580137eb448077f61c93fa12f
+      internalID: 1032500328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_170
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 134
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4806627c82b498d4f93c18d4091253e1
+      internalID: 1116632263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_171
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 129
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e640b729360cab4ab8246829e7120de
+      internalID: -1144003067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_172
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 130
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69011fa93651bb74da970499c34eb25d
+      internalID: 1213195864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_173
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 16
+        width: 136
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99e174759b845064f8dc3cc67149827f
+      internalID: -749397008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_174
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 19
+        width: 136
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ade56a0c710eb04b9111418e53948df
+      internalID: 82219044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_175
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 129
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3880bcb01c9adc94396fec72886c836d
+      internalID: 241817617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_176
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 16
+        width: 137
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00d24f8a19ac9f34f84c8218d3a4c970
+      internalID: -2137183209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_177
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 129
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28e5fd7a4f0963b4a803432631881473
+      internalID: 1800428671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_178
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 132
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b665c7259da7054d9fa5f8ea1e21721
+      internalID: -1180310918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_179
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 19
+        width: 147
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8fac5cda79ae9e4a92b5ab3119a876f
+      internalID: -150661032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_180
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 17
+        width: 161
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfc016d778247094c9e7e5f58bedc18c
+      internalID: -175885142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_181
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 132
+        width: 24
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d91aefab67cc054bb50d7fbb9aa997a
+      internalID: -680816722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_182
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 136
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c86b85a890055044eb8cb0a586d19935
+      internalID: 432865931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_183
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 135
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efb87ac58c2c8f84894e4e78d9663356
+      internalID: -440713493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_184
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 6
+        width: 149
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5c4fa1e97d6a1448a466e399369d60d
+      internalID: -1173151941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_185
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 131
+        width: 19
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4dad1118a00c4740816f5ea79b8e91e
+      internalID: 201896941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_186
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 131
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57f907f4adcfb7f48a03bac47057ae2d
+      internalID: 1882898268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_187
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 131
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52f6f111e038a4745b288dedf70f582a
+      internalID: -268062239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_188
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 131
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1cc51c7cdfa4da43866599be630fbe2
+      internalID: -260432077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_189
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 131
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e71725933de86db4cb8b31ea15ce9142
+      internalID: -1178173832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_190
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 131
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd2b6090cf793c44bb4400c4d653ce61
+      internalID: 202219295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_191
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 131
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f02713f09fdfb344bb86ea568f26f037
+      internalID: 897165645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_192
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 131
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d458941dc9b0d62469b7d043a44a9197
+      internalID: 1641730289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_193
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 130
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3557549041f5fe498f8e871dca12b9c
+      internalID: 1675428892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_194
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 129
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5049c138d605f7f4e9f3d377beb06728
+      internalID: -798631599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_195
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 131
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13a48f7303bbdee479686e613f7d1ac1
+      internalID: -2083665003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_196
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 94
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e59ebdebf96aed419dc810a5c89b177
+      internalID: -280058869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_197
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 98
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 938e62b10c23dfd4f864c44e3a8b2f73
+      internalID: 85570869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_198
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 89
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c3ec1429b2cdfe4eb296e39537eb31b
+      internalID: 1920857999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_199
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 88
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41ee7790f042a5349949eb2cea12fe24
+      internalID: -1079133392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_200
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 50
+        width: 10
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a10974102ce1434298dc8682610c42a
+      internalID: 1414977655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_201
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 51
+        width: 8
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c775793552a4aaf48a3f051e4246f97b
+      internalID: 1558014461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_202
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 54
+        width: 8
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3defe99c0f24ea541b16e12a7a08ce70
+      internalID: -766148731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_203
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 46
+        width: 21
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e8b73e603369f149bdee1309ae48bc5
+      internalID: 1709623194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_204
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 80
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 358ebeb303d5f764d904222bedc8dc45
+      internalID: -1895210544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_205
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 84
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 396e67420b361d344bd68eb5e1526a80
+      internalID: -2088352387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_206
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 83
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2262a0a99573b64f9c9a3d8a772af9a
+      internalID: 409666714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_207
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 88
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78bc58810c7054b4d8af80495f086ffe
+      internalID: -1374870945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_208
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 64
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 804d7ac9a7455ee44b091803b31e84a5
+      internalID: -2133195267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_209
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 52
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22c3e35c8b68ff84986120b57c9f38a0
+      internalID: 1617381168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_210
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 52
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1a7c2bc3646d434d939826655b8fd10
+      internalID: -658209355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_211
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 45
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb4bfd753ee93a342ac8866bbffc5fc6
+      internalID: 546374285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_212
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 47
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7268ac9c919a2874b823abd3d58d2e73
+      internalID: 1733423968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_213
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 47
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2edb56026440ee84580fb0cc24e2bda0
+      internalID: 1167943223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_214
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 44
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d368f2f3ed45cd84c851c62feb914c07
+      internalID: -1113196395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_215
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 41
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af4df678ed770b046962ef6e8d16158e
+      internalID: -1599207878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_216
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 39
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f89ec6c6afa7d2448b48763e37ff165b
+      internalID: -1809320502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_217
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 42
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ae9aad16e9587d42b4f11cb26e73817
+      internalID: -1641252368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_218
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 18
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d580c8642571b2f4b8e70a6919ecd74b
+      internalID: 1824233349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_219
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 17
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98f6ddfdab7c2c94eab457b3d9aae4eb
+      internalID: 1943344340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_220
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 16
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5447c810376b3d74fb8220bdf27288f1
+      internalID: 330312030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_221
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 16
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 035739daf4d78fb43b61b158f1f73225
+      internalID: 504683039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_222
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 14
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9662afdef54b5da46a982202210d7e28
+      internalID: 1277596998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_223
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 17
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdd05047c05d2194eb3cfc24a9d0d174
+      internalID: 1500776851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_224
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 16
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbd9a961ed5af20469dba8cc37624aea
+      internalID: 2091421792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_225
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 16
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e94b0ccf73eb1804182aadd1f57b5138
+      internalID: -2011569389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_226
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 19
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f259c6e7809722e44b225d492a90ffd4
+      internalID: 174497853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_227
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 17
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19b917e410284f74997186ae04b06be3
+      internalID: 544913137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_228
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 18
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 903d7cc238386514994cf2c986a8d257
+      internalID: -825738541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_229
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 16
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30b5bd0d185d1af4e90514c1a7890638
+      internalID: -817631798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_230
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 15
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab05401a4f675454aa55445944447364
+      internalID: -1238808752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_231
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 19
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9777e775eaef88947b94938897bdf6fb
+      internalID: -1291819487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_232
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 7
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79effffc86370d644bc47920209e1f7b
+      internalID: 348427189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_233
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 13
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 747e508203510ca46a5ff33f20ce38ff
+      internalID: -129277705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_234
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 12
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20734d3de2b437444b6b4ab899c20e98
+      internalID: 1050230601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_235
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 13
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeb1a0b96cb287142b086e124c2cff55
+      internalID: -508962326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_236
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 7
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15130f6bd6be93f4b90d1f6b4216d0ff
+      internalID: 431912715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_237
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 3
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f7d1b3fbaabcdb4bb31c4d11a1552f2
+      internalID: 260755208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_238
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 4
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99d6a168f5865ed46a2b51765bce9407
+      internalID: -1866429743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_239
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 3
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ddf25d8e1d623c44861b7ff7865d333
+      internalID: 1278987032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cosmic_rainbow_finale_sheet_240
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 5
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fcc59243a1bac748af4adf2002a47e8
+      internalID: 181270236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ca56174dac39c2f4180e424e2d491568
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      cosmic_rainbow_finale_sheet_0: -1159692197
+      cosmic_rainbow_finale_sheet_1: 498156098
+      cosmic_rainbow_finale_sheet_10: 1956609260
+      cosmic_rainbow_finale_sheet_100: 1029756947
+      cosmic_rainbow_finale_sheet_101: 559530564
+      cosmic_rainbow_finale_sheet_102: 666495766
+      cosmic_rainbow_finale_sheet_103: -1317931870
+      cosmic_rainbow_finale_sheet_104: -651687925
+      cosmic_rainbow_finale_sheet_105: -1223517650
+      cosmic_rainbow_finale_sheet_106: 1304855033
+      cosmic_rainbow_finale_sheet_107: -471774112
+      cosmic_rainbow_finale_sheet_108: -234580456
+      cosmic_rainbow_finale_sheet_109: -115699253
+      cosmic_rainbow_finale_sheet_11: -1420261530
+      cosmic_rainbow_finale_sheet_110: 964043859
+      cosmic_rainbow_finale_sheet_111: -1685075491
+      cosmic_rainbow_finale_sheet_112: -1471330544
+      cosmic_rainbow_finale_sheet_113: 2043386564
+      cosmic_rainbow_finale_sheet_114: -1900581145
+      cosmic_rainbow_finale_sheet_115: -1938453082
+      cosmic_rainbow_finale_sheet_116: -1950693525
+      cosmic_rainbow_finale_sheet_117: 805020398
+      cosmic_rainbow_finale_sheet_118: -1483906765
+      cosmic_rainbow_finale_sheet_119: 338026728
+      cosmic_rainbow_finale_sheet_12: 1899664250
+      cosmic_rainbow_finale_sheet_120: 629286127
+      cosmic_rainbow_finale_sheet_121: 843234857
+      cosmic_rainbow_finale_sheet_122: -217094769
+      cosmic_rainbow_finale_sheet_123: 1325254789
+      cosmic_rainbow_finale_sheet_124: 2109097990
+      cosmic_rainbow_finale_sheet_125: 1543799789
+      cosmic_rainbow_finale_sheet_126: -178735376
+      cosmic_rainbow_finale_sheet_127: -1257740055
+      cosmic_rainbow_finale_sheet_128: -823601918
+      cosmic_rainbow_finale_sheet_129: -2140430058
+      cosmic_rainbow_finale_sheet_13: 116599667
+      cosmic_rainbow_finale_sheet_130: -1791595684
+      cosmic_rainbow_finale_sheet_131: -1745700206
+      cosmic_rainbow_finale_sheet_132: -1528208301
+      cosmic_rainbow_finale_sheet_133: 1844003757
+      cosmic_rainbow_finale_sheet_134: 2109750030
+      cosmic_rainbow_finale_sheet_135: -2020683541
+      cosmic_rainbow_finale_sheet_136: -336397146
+      cosmic_rainbow_finale_sheet_137: 1373447686
+      cosmic_rainbow_finale_sheet_138: 1071807076
+      cosmic_rainbow_finale_sheet_139: -1144921458
+      cosmic_rainbow_finale_sheet_14: -2122543604
+      cosmic_rainbow_finale_sheet_140: -330513172
+      cosmic_rainbow_finale_sheet_141: 1539740521
+      cosmic_rainbow_finale_sheet_142: -556562461
+      cosmic_rainbow_finale_sheet_143: 177344418
+      cosmic_rainbow_finale_sheet_144: 22435501
+      cosmic_rainbow_finale_sheet_145: -351666360
+      cosmic_rainbow_finale_sheet_146: 1079131438
+      cosmic_rainbow_finale_sheet_147: 1848229393
+      cosmic_rainbow_finale_sheet_148: 18055680
+      cosmic_rainbow_finale_sheet_149: 1712689590
+      cosmic_rainbow_finale_sheet_15: 604813778
+      cosmic_rainbow_finale_sheet_150: 2096329707
+      cosmic_rainbow_finale_sheet_151: -665124305
+      cosmic_rainbow_finale_sheet_152: 359572448
+      cosmic_rainbow_finale_sheet_153: -850661532
+      cosmic_rainbow_finale_sheet_154: -952143846
+      cosmic_rainbow_finale_sheet_155: 1041604070
+      cosmic_rainbow_finale_sheet_156: 1886584473
+      cosmic_rainbow_finale_sheet_157: -1744824433
+      cosmic_rainbow_finale_sheet_158: 419331183
+      cosmic_rainbow_finale_sheet_159: -1335929858
+      cosmic_rainbow_finale_sheet_16: -1492822352
+      cosmic_rainbow_finale_sheet_160: 1834796161
+      cosmic_rainbow_finale_sheet_161: -632701202
+      cosmic_rainbow_finale_sheet_162: 2107730186
+      cosmic_rainbow_finale_sheet_163: 946850898
+      cosmic_rainbow_finale_sheet_164: -1536044272
+      cosmic_rainbow_finale_sheet_165: 875941652
+      cosmic_rainbow_finale_sheet_166: 2048033707
+      cosmic_rainbow_finale_sheet_167: 1612389796
+      cosmic_rainbow_finale_sheet_168: 1468007301
+      cosmic_rainbow_finale_sheet_169: 1032500328
+      cosmic_rainbow_finale_sheet_17: -253181588
+      cosmic_rainbow_finale_sheet_170: 1116632263
+      cosmic_rainbow_finale_sheet_171: -1144003067
+      cosmic_rainbow_finale_sheet_172: 1213195864
+      cosmic_rainbow_finale_sheet_173: -749397008
+      cosmic_rainbow_finale_sheet_174: 82219044
+      cosmic_rainbow_finale_sheet_175: 241817617
+      cosmic_rainbow_finale_sheet_176: -2137183209
+      cosmic_rainbow_finale_sheet_177: 1800428671
+      cosmic_rainbow_finale_sheet_178: -1180310918
+      cosmic_rainbow_finale_sheet_179: -150661032
+      cosmic_rainbow_finale_sheet_18: 318168463
+      cosmic_rainbow_finale_sheet_180: -175885142
+      cosmic_rainbow_finale_sheet_181: -680816722
+      cosmic_rainbow_finale_sheet_182: 432865931
+      cosmic_rainbow_finale_sheet_183: -440713493
+      cosmic_rainbow_finale_sheet_184: -1173151941
+      cosmic_rainbow_finale_sheet_185: 201896941
+      cosmic_rainbow_finale_sheet_186: 1882898268
+      cosmic_rainbow_finale_sheet_187: -268062239
+      cosmic_rainbow_finale_sheet_188: -260432077
+      cosmic_rainbow_finale_sheet_189: -1178173832
+      cosmic_rainbow_finale_sheet_19: -1346640563
+      cosmic_rainbow_finale_sheet_190: 202219295
+      cosmic_rainbow_finale_sheet_191: 897165645
+      cosmic_rainbow_finale_sheet_192: 1641730289
+      cosmic_rainbow_finale_sheet_193: 1675428892
+      cosmic_rainbow_finale_sheet_194: -798631599
+      cosmic_rainbow_finale_sheet_195: -2083665003
+      cosmic_rainbow_finale_sheet_196: -280058869
+      cosmic_rainbow_finale_sheet_197: 85570869
+      cosmic_rainbow_finale_sheet_198: 1920857999
+      cosmic_rainbow_finale_sheet_199: -1079133392
+      cosmic_rainbow_finale_sheet_2: 1044320887
+      cosmic_rainbow_finale_sheet_20: -299363050
+      cosmic_rainbow_finale_sheet_200: 1414977655
+      cosmic_rainbow_finale_sheet_201: 1558014461
+      cosmic_rainbow_finale_sheet_202: -766148731
+      cosmic_rainbow_finale_sheet_203: 1709623194
+      cosmic_rainbow_finale_sheet_204: -1895210544
+      cosmic_rainbow_finale_sheet_205: -2088352387
+      cosmic_rainbow_finale_sheet_206: 409666714
+      cosmic_rainbow_finale_sheet_207: -1374870945
+      cosmic_rainbow_finale_sheet_208: -2133195267
+      cosmic_rainbow_finale_sheet_209: 1617381168
+      cosmic_rainbow_finale_sheet_21: 1291945856
+      cosmic_rainbow_finale_sheet_210: -658209355
+      cosmic_rainbow_finale_sheet_211: 546374285
+      cosmic_rainbow_finale_sheet_212: 1733423968
+      cosmic_rainbow_finale_sheet_213: 1167943223
+      cosmic_rainbow_finale_sheet_214: -1113196395
+      cosmic_rainbow_finale_sheet_215: -1599207878
+      cosmic_rainbow_finale_sheet_216: -1809320502
+      cosmic_rainbow_finale_sheet_217: -1641252368
+      cosmic_rainbow_finale_sheet_218: 1824233349
+      cosmic_rainbow_finale_sheet_219: 1943344340
+      cosmic_rainbow_finale_sheet_22: 1601218270
+      cosmic_rainbow_finale_sheet_220: 330312030
+      cosmic_rainbow_finale_sheet_221: 504683039
+      cosmic_rainbow_finale_sheet_222: 1277596998
+      cosmic_rainbow_finale_sheet_223: 1500776851
+      cosmic_rainbow_finale_sheet_224: 2091421792
+      cosmic_rainbow_finale_sheet_225: -2011569389
+      cosmic_rainbow_finale_sheet_226: 174497853
+      cosmic_rainbow_finale_sheet_227: 544913137
+      cosmic_rainbow_finale_sheet_228: -825738541
+      cosmic_rainbow_finale_sheet_229: -817631798
+      cosmic_rainbow_finale_sheet_23: -359536165
+      cosmic_rainbow_finale_sheet_230: -1238808752
+      cosmic_rainbow_finale_sheet_231: -1291819487
+      cosmic_rainbow_finale_sheet_232: 348427189
+      cosmic_rainbow_finale_sheet_233: -129277705
+      cosmic_rainbow_finale_sheet_234: 1050230601
+      cosmic_rainbow_finale_sheet_235: -508962326
+      cosmic_rainbow_finale_sheet_236: 431912715
+      cosmic_rainbow_finale_sheet_237: 260755208
+      cosmic_rainbow_finale_sheet_238: -1866429743
+      cosmic_rainbow_finale_sheet_239: 1278987032
+      cosmic_rainbow_finale_sheet_24: -882904213
+      cosmic_rainbow_finale_sheet_240: 181270236
+      cosmic_rainbow_finale_sheet_25: -758150207
+      cosmic_rainbow_finale_sheet_26: -498109894
+      cosmic_rainbow_finale_sheet_27: -944392706
+      cosmic_rainbow_finale_sheet_28: -685982569
+      cosmic_rainbow_finale_sheet_29: 2087063647
+      cosmic_rainbow_finale_sheet_3: -766152162
+      cosmic_rainbow_finale_sheet_30: -534893135
+      cosmic_rainbow_finale_sheet_31: -361087442
+      cosmic_rainbow_finale_sheet_32: -599382918
+      cosmic_rainbow_finale_sheet_33: -262364065
+      cosmic_rainbow_finale_sheet_34: -918445072
+      cosmic_rainbow_finale_sheet_35: -1705169784
+      cosmic_rainbow_finale_sheet_36: 1067997382
+      cosmic_rainbow_finale_sheet_37: 1987946639
+      cosmic_rainbow_finale_sheet_38: 1583055608
+      cosmic_rainbow_finale_sheet_39: 233437265
+      cosmic_rainbow_finale_sheet_4: -49526587
+      cosmic_rainbow_finale_sheet_40: 1391750580
+      cosmic_rainbow_finale_sheet_41: -196084673
+      cosmic_rainbow_finale_sheet_42: 1767433452
+      cosmic_rainbow_finale_sheet_43: -1813576398
+      cosmic_rainbow_finale_sheet_44: -451331084
+      cosmic_rainbow_finale_sheet_45: -1544516971
+      cosmic_rainbow_finale_sheet_46: -1128350841
+      cosmic_rainbow_finale_sheet_47: -1331082732
+      cosmic_rainbow_finale_sheet_48: 1880015646
+      cosmic_rainbow_finale_sheet_49: -1819827133
+      cosmic_rainbow_finale_sheet_5: -1768301156
+      cosmic_rainbow_finale_sheet_50: 1239377029
+      cosmic_rainbow_finale_sheet_51: 1401249690
+      cosmic_rainbow_finale_sheet_52: -1908281026
+      cosmic_rainbow_finale_sheet_53: 115256552
+      cosmic_rainbow_finale_sheet_54: -1427657295
+      cosmic_rainbow_finale_sheet_55: 323379922
+      cosmic_rainbow_finale_sheet_56: -1935842607
+      cosmic_rainbow_finale_sheet_57: 347279540
+      cosmic_rainbow_finale_sheet_58: 714853013
+      cosmic_rainbow_finale_sheet_59: -1050621425
+      cosmic_rainbow_finale_sheet_6: 233491436
+      cosmic_rainbow_finale_sheet_60: 1988213356
+      cosmic_rainbow_finale_sheet_61: -436694727
+      cosmic_rainbow_finale_sheet_62: -991027355
+      cosmic_rainbow_finale_sheet_63: 1152391487
+      cosmic_rainbow_finale_sheet_64: -381239822
+      cosmic_rainbow_finale_sheet_65: 108846720
+      cosmic_rainbow_finale_sheet_66: 609446035
+      cosmic_rainbow_finale_sheet_67: -1206254662
+      cosmic_rainbow_finale_sheet_68: 608716795
+      cosmic_rainbow_finale_sheet_69: 12686382
+      cosmic_rainbow_finale_sheet_7: -776580033
+      cosmic_rainbow_finale_sheet_70: -866689205
+      cosmic_rainbow_finale_sheet_71: 1107248029
+      cosmic_rainbow_finale_sheet_72: -45898810
+      cosmic_rainbow_finale_sheet_73: 1041793023
+      cosmic_rainbow_finale_sheet_74: -407116269
+      cosmic_rainbow_finale_sheet_75: -1649731059
+      cosmic_rainbow_finale_sheet_76: -1721821133
+      cosmic_rainbow_finale_sheet_77: -1086403146
+      cosmic_rainbow_finale_sheet_78: 1016758556
+      cosmic_rainbow_finale_sheet_79: 1149118987
+      cosmic_rainbow_finale_sheet_8: 498195562
+      cosmic_rainbow_finale_sheet_80: -1113887663
+      cosmic_rainbow_finale_sheet_81: -1761146762
+      cosmic_rainbow_finale_sheet_82: 997066035
+      cosmic_rainbow_finale_sheet_83: 24210291
+      cosmic_rainbow_finale_sheet_84: 1157000828
+      cosmic_rainbow_finale_sheet_85: 1302183075
+      cosmic_rainbow_finale_sheet_86: 322754116
+      cosmic_rainbow_finale_sheet_87: 1249521321
+      cosmic_rainbow_finale_sheet_88: -1445076993
+      cosmic_rainbow_finale_sheet_89: -16812560
+      cosmic_rainbow_finale_sheet_9: 1981955350
+      cosmic_rainbow_finale_sheet_90: -545471894
+      cosmic_rainbow_finale_sheet_91: 1059705022
+      cosmic_rainbow_finale_sheet_92: -1561510348
+      cosmic_rainbow_finale_sheet_93: 2100654761
+      cosmic_rainbow_finale_sheet_94: 1457429379
+      cosmic_rainbow_finale_sheet_95: -249761264
+      cosmic_rainbow_finale_sheet_96: -1536093766
+      cosmic_rainbow_finale_sheet_97: -643029689
+      cosmic_rainbow_finale_sheet_98: 1772047819
+      cosmic_rainbow_finale_sheet_99: 1774537392
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
