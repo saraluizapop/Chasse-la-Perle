@@ -64,7 +64,7 @@ public class PortalAltar : MonoBehaviour
                 CatGuide guide = Object.FindAnyObjectByType<CatGuide>();
                 if (guide != null)
                 {
-                    guide.DonnerConseil("Il nous manque encore " + manque + " gemme(s) pour activer le portail !");
+                    guide.DonnerConseil("Il nous manque encore " + manque + " gemmes pour activer le portail!");
                 }
             }
         }

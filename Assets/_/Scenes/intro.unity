@@ -811,7 +811,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 311.30005, y: -177.5}
+  m_AnchoredPosition: {x: 311.30005, y: -230.3}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &415212101
@@ -2974,7 +2974,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -129, y: 0}
+  m_AnchoredPosition: {x: -286.7, y: 143.2}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1898726806
@@ -2997,10 +2997,14 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Sara Pop\nInt\xE9ractivit\xE9 Ludique\nAssets - Read.me Github\n"
+  m_text: "Sara Pop\r\nInteractivit\xE9 ludique | 2026\r\nTechniques d'int\xE9gration
+    multim\xE9dias\r\nColl\xE8ge Montmorency\r\n\r\nVISUELS                                 
+    SON\r\nIdyllic Fantasy Nature        Pixabay \xB7 Freesound\nby  PXLTIGER                  
+    \r\n\r\nPOLICE                                  OUTILS\r\nBest Christmas                    
+    Unity \xB7 Starter Assets \xB7 CES\nby Typhoon Type               "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 6f89ed12b333ff24f89a7a9b54a8f359, type: 2}
-  m_sharedMaterial: {fileID: 2140032, guid: dc36b3fdc14f47ebb36fd484a67e268a, type: 2}
+  m_sharedMaterial: {fileID: 4678182841610865724, guid: 6f89ed12b333ff24f89a7a9b54a8f359, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3024,8 +3028,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 22.7
+  m_fontSizeBase: 22.7
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -3066,7 +3070,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1898726807
