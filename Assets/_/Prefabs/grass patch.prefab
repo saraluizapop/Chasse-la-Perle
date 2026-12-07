@@ -722,6 +722,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7857937025544175570}
+  - component: {fileID: 4882628413628640645}
   m_Layer: 0
   m_Name: GameObject
   m_TagString: Untagged
@@ -744,6 +745,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 5562543691558333923}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &4882628413628640645
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5309229038875369791}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 0}
 --- !u!1 &5652759939375339240
 GameObject:
   m_ObjectHideFlags: 0
@@ -1137,7 +1160,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (22)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -1202,7 +1228,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (8)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -1332,7 +1361,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -1397,7 +1429,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (6)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -1527,7 +1562,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: darker grass
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4201054045544671208, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
+    - {fileID: 9142048753376670371, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2480753680073937707, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
@@ -1657,7 +1694,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: darker grass (31)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4201054045544671208, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
+    - {fileID: 9142048753376670371, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2480753680073937707, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
@@ -1722,7 +1761,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: darker grass (20)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4201054045544671208, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
+    - {fileID: 9142048753376670371, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2480753680073937707, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
@@ -1787,7 +1828,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: darker grass (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4201054045544671208, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
+    - {fileID: 9142048753376670371, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2480753680073937707, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
@@ -1852,7 +1895,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (9)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -1917,7 +1963,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: darker grass (32)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4201054045544671208, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
+    - {fileID: 9142048753376670371, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2480753680073937707, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
@@ -1982,7 +2030,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (7)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4201054045544671208, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
+    - {fileID: 9142048753376670371, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2480753680073937707, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
@@ -2047,7 +2097,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: darker grass (29)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4201054045544671208, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
+    - {fileID: 9142048753376670371, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2480753680073937707, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
@@ -2112,7 +2164,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (23)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -2177,7 +2232,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: darker grass (3)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4201054045544671208, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
+    - {fileID: 9142048753376670371, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2480753680073937707, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
@@ -2242,7 +2299,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (24)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -2307,7 +2367,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (3)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -2372,7 +2435,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (39)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -2567,7 +2633,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: darker grass (18)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4201054045544671208, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
+    - {fileID: 9142048753376670371, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2480753680073937707, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
@@ -2632,7 +2700,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (37)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -2655,15 +2726,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: a8a66a89963935b4e966c8e617de4cb3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 25.507164
+      value: 40.76155
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a8a66a89963935b4e966c8e617de4cb3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.0000410676
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a8a66a89963935b4e966c8e617de4cb3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -10.7649975
+      value: 6.926706
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: a8a66a89963935b4e966c8e617de4cb3, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2813,6 +2884,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a8a66a89963935b4e966c8e617de4cb3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 4948395103086390198}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a8a66a89963935b4e966c8e617de4cb3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8643996378793602413}
   m_SourcePrefab: {fileID: 100100000, guid: a8a66a89963935b4e966c8e617de4cb3, type: 3}
 --- !u!1 &5078354661671237465 stripped
 GameObject:
@@ -2820,6 +2894,28 @@ GameObject:
   m_PrefabInstance: {fileID: 5384222101375928840}
   m_PrefabAsset: {fileID: 0}
 --- !u!64 &4948395103086390198
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5078354661671237465}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 0
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -1507585806025751008, guid: a8a66a89963935b4e966c8e617de4cb3, type: 3}
+--- !u!64 &8643996378793602413
 MeshCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2898,7 +2994,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (38)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -2963,7 +3062,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: darker grass (19)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4201054045544671208, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
+    - {fileID: 9142048753376670371, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2480753680073937707, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
@@ -3028,7 +3129,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -3093,7 +3197,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (5)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -3158,7 +3265,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (4)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -3288,7 +3398,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: darker grass (30)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4201054045544671208, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
+    - {fileID: 9142048753376670371, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2480753680073937707, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
@@ -3353,7 +3465,9 @@ PrefabInstance:
       propertyPath: m_Name
       value: darker grass (4)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4201054045544671208, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
+    - {fileID: 9142048753376670371, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 2480753680073937707, guid: 1b8b3cd849274c44e904ee2a0dde2e92, type: 3}
@@ -3418,7 +3532,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass (25)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
@@ -3483,7 +3600,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Grass
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7278007643466440938, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1199814580209596201, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
+    - {fileID: 1399625906695209135, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4853521776364080423, guid: 31866bc3758f7d549aacee8f8b5f3ccc, type: 3}
