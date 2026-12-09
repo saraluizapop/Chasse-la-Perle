@@ -154,7 +154,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 430, y: -175}
+  m_AnchoredPosition: {x: 402, y: -131}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &387802033
@@ -520,7 +520,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 362, y: -235}
+  m_AnchoredPosition: {x: 334, y: -191}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &641357795
@@ -592,14 +592,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.5342806, g: 0.21824849, b: 0.7660377, a: 1}
+  m_Color: {r: 1, g: 0.3679244, b: 0.729846, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: b9c5a8e656e01e04da0088c7aa71015f, type: 3}
+  m_Sprite: {fileID: -743152749, guid: 93e623e129ce396409151321335a2c54, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -742,15 +742,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: Retour menu
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 6f89ed12b333ff24f89a7a9b54a8f359, type: 2}
-  m_sharedMaterial: {fileID: 4678182841610865724, guid: 6f89ed12b333ff24f89a7a9b54a8f359, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 18c026cd229c49c478e2282b8b46cb43, type: 2}
+  m_sharedMaterial: {fileID: 6072416668642420691, guid: 18c026cd229c49c478e2282b8b46cb43, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278512639
-  m_fontColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+    rgba: 4293314303
+  m_fontColor: {r: 1, g: 0.7754717, b: 0.90377355, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
