@@ -12,12 +12,20 @@ public class StatueExchange : MonoBehaviour
     public float dureeApparition = 0.6f;
     public float delaiEntreNenuphars = 0.25f;
 
+    [Header("Cinématique (Caméra Nénuphars)")]
+    public GameObject camNenuphars;
+    public GameObject cameraJoueur;
+    public GameObject joueur;
+    public GameObject canvasHUD;
+    [Tooltip("Temps d'attente après le dernier nénuphar avant de revenir au joueur")]
+    public float pauseApresApparition = 1.0f;
+
     [Header("Dialogue du chat après l'échange")]
     [TextArea(2, 4)]
     public string[] messagesStatueActivee = new string[]
     {
         "Incroyable ! La statue a accepté les 3 gemmes !",
-        "Un chemain de nénuphars est apparu sur le lac !"
+        "Regarde, les nénuphars ont poussé ! Vite, traversons vers le Jardin secret !"
     };
 
     [Header("Audio (Optionnel)")]
@@ -29,14 +37,17 @@ public class StatueExchange : MonoBehaviour
 
     void Start()
     {
-        // Cache le groupe complet des 6 nénuphars au début
         if (pontNenuphars != null)
         {
             pontNenuphars.SetActive(false);
         }
+
+        if (camNenuphars != null)
+        {
+            camNenuphars.SetActive(false);
+        }
     }
 
-    [System.Obsolete]
     private void OnTriggerEnter(Collider other)
     {
         if (dejaActivee) return;
@@ -54,12 +65,11 @@ public class StatueExchange : MonoBehaviour
                 }
                 else
                 {
-                    CatGuide chatGuide = FindFirstObjectByType<CatGuide>();
-                    CatGuide chat = chatGuide;
+                    CatGuide chat = FindFirstObjectByType<CatGuide>();
                     if (chat != null)
                     {
                         int manquantes = gemmesRequises - inventaire.gemCount;
-                        chat.DonnerConseil("Il te manque encore " + manquantes + " gemmes !");
+                        chat.DonnerConseil("Il te manque encore " + manquantes + " gemme(s) pour réveiller la statue !");
                     }
                 }
             }
@@ -81,14 +91,40 @@ public class StatueExchange : MonoBehaviour
             audioSource.PlayOneShot(sonActivationStatue);
         }
 
-        StartCoroutine(FaireApparaitreGroupe());
+        StartCoroutine(SequenceCinematiqueNenuphars());
+    }
 
-        CatGuide chat = FindAnyObjectByType<CatGuide>();
+    private IEnumerator SequenceCinematiqueNenuphars()
+    {
+        // 1. Passe sur la caméra des nénuphars et fige le gameplay
+        if (canvasHUD != null) canvasHUD.SetActive(false);
+        if (joueur != null) joueur.SetActive(false);
+        if (cameraJoueur != null) cameraJoueur.SetActive(false);
+        if (camNenuphars != null) camNenuphars.SetActive(true);
+
+        // Petite pause avant le premier nénuphar
+        yield return new WaitForSeconds(0.4f);
+
+        // 2. Fait apparaître les nénuphars un par un devant la caméra
+        yield return StartCoroutine(FaireApparaitreGroupe());
+
+        // 3. Laisse le joueur admirer le pont complet un court instant
+        yield return new WaitForSeconds(pauseApresApparition);
+
+        // 4. Revient au joueur et réaffiche le HUD
+        if (camNenuphars != null) camNenuphars.SetActive(false);
+        if (cameraJoueur != null) cameraJoueur.SetActive(true);
+        if (joueur != null) joueur.SetActive(true);
+        if (canvasHUD != null) canvasHUD.SetActive(true);
+
+        // 5. Lance le dialogue du chat une fois le HUD revenu
+        CatGuide chat = FindFirstObjectByType<CatGuide>();
         if (chat != null && messagesStatueActivee != null && messagesStatueActivee.Length > 0)
         {
             chat.DonnerSequenceConseils(messagesStatueActivee);
         }
     }
+
     private IEnumerator FaireApparaitreGroupe()
     {
         if (pontNenuphars == null) yield break;
@@ -113,6 +149,7 @@ public class StatueExchange : MonoBehaviour
 
             if (audioSource != null && sonNenuphar != null)
             {
+                audioSource.pitch = 1.0f + (i * 0.06f);
                 audioSource.PlayOneShot(sonNenuphar);
             }
 
@@ -128,5 +165,7 @@ public class StatueExchange : MonoBehaviour
             enfant.localScale = cible;
             yield return new WaitForSeconds(delaiEntreNenuphars);
         }
+
+        if (audioSource != null) audioSource.pitch = 1.0f;
     }
 }
