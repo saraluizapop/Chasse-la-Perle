@@ -347674,11 +347674,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2891966450314399747, guid: 440195fa05b348143a959a8c56238402, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 1069
+      value: 1066
       objectReference: {fileID: 0}
     - target: {fileID: 2891966450314399747, guid: 440195fa05b348143a959a8c56238402, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 412
+      value: 439
       objectReference: {fileID: 0}
     - target: {fileID: 3313000264441850539, guid: 440195fa05b348143a959a8c56238402, type: 3}
       propertyPath: m_Pivot.x
